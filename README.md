@@ -31,7 +31,7 @@ The block should display a single team member and support the following editable
 - Sensible use of block attributes and their types in `block.json`
 - Proper separation of editor styles (`editor.scss`) and frontend styles (`style.scss`)
 - A PHP render callback that outputs safe, well-structured HTML
-- A brief explanation of your choices in this `README.md` (see section below)
+- A brief explanation of your choices
 
 ---
 
@@ -97,10 +97,3 @@ web/app/themes/eds-theme/
 │       └── index.scss        # Theme SCSS entry point
 └── functions.php
 ```
-
----
-
-## Your Notes
-
-_Use this section to explain your implementation choices, any trade-offs you made, or things you would do differently with more time._
-
