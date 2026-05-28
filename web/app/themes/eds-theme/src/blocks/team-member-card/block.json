@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "eds-theme/team-member-card",
+	"version": "1.0.0",
+	"title": "Team Member Card",
+	"category": "theme",
+	"description": "Displays a single team member with their name, job title and photo.",
+	"keywords": ["team", "member", "card", "person"],
+	"textdomain": "eds-theme",
+	"attributes": {
+	},
+	"supports": {
+		"html": false,
+		"align": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

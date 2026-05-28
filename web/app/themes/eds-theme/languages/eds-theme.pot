@@ -1,0 +1,420 @@
+# Copyright (C) 2026 EDS
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: EDS Theme 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/eds-theme\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-24T13:10:07+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: eds-theme\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "EDS Theme"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "WordPress theme structure for EDS."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+#: inc/classes/class-register-blocks.php:128
+msgid "EDS"
+msgstr ""
+
+#: footer.php:126
+msgid "Blijf op de hoogte"
+msgstr ""
+
+#: footer.php:128
+msgid "Krijg wekelijks als eerste te horen over het laatste nieuws, uitslagen en events."
+msgstr ""
+
+#: footer.php:138
+msgid "Selecteer een Gravity Form in Site Settings > Footer."
+msgstr ""
+
+#: footer.php:167
+msgid "Menu 1"
+msgstr ""
+
+#: footer.php:177
+msgid "Menu 2"
+msgstr ""
+
+#: footer.php:187
+msgid "Menu 3"
+msgstr ""
+
+#: footer.php:197
+msgid "Contact"
+msgstr ""
+
+#: footer.php:230
+msgid "KNRB Partners"
+msgstr ""
+
+#: footer.php:236
+msgid "KNRB Suppliers"
+msgstr ""
+
+#: inc/blocks/button-double/button-double.php:13
+msgid "Primary action"
+msgstr ""
+
+#: inc/blocks/button-double/button-double.php:33
+msgid "Secondary action"
+msgstr ""
+
+#: inc/blocks/button/button.php:11
+msgid "Button"
+msgstr ""
+
+#: inc/functions/site-settings.php:50
+#: inc/functions/site-settings.php:51
+#: inc/functions/site-settings.php:62
+#: inc/functions/site-settings.php:63
+msgid "Site Settings"
+msgstr ""
+
+#: inc/functions/site-settings.php:76
+#: inc/functions/site-settings.php:86
+msgid "Footer Settings"
+msgstr ""
+
+#: inc/functions/site-settings.php:77
+#: inc/functions/site-settings.php:87
+msgid "Footer"
+msgstr ""
+
+#: inc/functions/theme-setup.php:21
+msgid "Footer Menu 1"
+msgstr ""
+
+#: inc/functions/theme-setup.php:22
+msgid "Footer Menu 2"
+msgstr ""
+
+#: inc/functions/theme-setup.php:23
+msgid "Footer Menu 3"
+msgstr ""
+
+#: inc/functions/theme-setup.php:24
+msgid "Footer Absolute Menu"
+msgstr ""
+
+#: inc/blocks/accordion/block.json
+msgctxt "block title"
+msgid "Accordion"
+msgstr ""
+
+#: inc/blocks/accordion/block.json
+msgctxt "block description"
+msgid "A custom accordion block using EDS accordion behavior."
+msgstr ""
+
+#: inc/blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "accordion"
+msgstr ""
+
+#: inc/blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "toggle"
+msgstr ""
+
+#: inc/blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "collapse"
+msgstr ""
+
+#: inc/blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "faq"
+msgstr ""
+
+#: inc/blocks/button-double/block.json
+msgctxt "block title"
+msgid "Button Double"
+msgstr ""
+
+#: inc/blocks/button-double/block.json
+msgctxt "block description"
+msgid "Render two buttons side by side."
+msgstr ""
+
+#: inc/blocks/button-double/block.json
+#: inc/blocks/button/block.json
+msgctxt "block keyword"
+msgid "button"
+msgstr ""
+
+#: inc/blocks/button-double/block.json
+msgctxt "block keyword"
+msgid "double"
+msgstr ""
+
+#: inc/blocks/button-double/block.json
+#: inc/blocks/button/block.json
+#: inc/blocks/row-content-center/block.json
+msgctxt "block keyword"
+msgid "cta"
+msgstr ""
+
+#: inc/blocks/button-double/block.json
+msgctxt "block keyword"
+msgid "actions"
+msgstr ""
+
+#: inc/blocks/button/block.json
+msgctxt "block title"
+msgid "Button"
+msgstr ""
+
+#: inc/blocks/button/block.json
+msgctxt "block description"
+msgid "Single button block with Default, Prominent, and Link variants."
+msgstr ""
+
+#: inc/blocks/button/block.json
+msgctxt "block keyword"
+msgid "link"
+msgstr ""
+
+#: inc/blocks/card/block.json
+msgctxt "block title"
+msgid "Card"
+msgstr ""
+
+#: inc/blocks/card/block.json
+msgctxt "block description"
+msgid "An EDS card component with optional header and footer."
+msgstr ""
+
+#: inc/blocks/card/block.json
+msgctxt "block keyword"
+msgid "card"
+msgstr ""
+
+#: inc/blocks/card/block.json
+msgctxt "block keyword"
+msgid "box"
+msgstr ""
+
+#: inc/blocks/card/block.json
+msgctxt "block keyword"
+msgid "panel"
+msgstr ""
+
+#: inc/blocks/card/block.json
+#: inc/blocks/row-content-center/block.json
+#: inc/blocks/row-image-left/block.json
+#: inc/blocks/row-image-right/block.json
+msgctxt "block keyword"
+msgid "content"
+msgstr ""
+
+#: inc/blocks/gap/block.json
+msgctxt "block title"
+msgid "Gap"
+msgstr ""
+
+#: inc/blocks/gap/block.json
+msgctxt "block description"
+msgid "Add spacing between blocks."
+msgstr ""
+
+#: inc/blocks/gap/block.json
+msgctxt "block keyword"
+msgid "gap"
+msgstr ""
+
+#: inc/blocks/gap/block.json
+msgctxt "block keyword"
+msgid "spacer"
+msgstr ""
+
+#: inc/blocks/gap/block.json
+msgctxt "block keyword"
+msgid "space"
+msgstr ""
+
+#: inc/blocks/heading/block.json
+msgctxt "block title"
+msgid "Heading"
+msgstr ""
+
+#: inc/blocks/heading/block.json
+msgctxt "block description"
+msgid "A custom heading block that uses ACF fields."
+msgstr ""
+
+#: inc/blocks/heading/block.json
+msgctxt "block keyword"
+msgid "heading"
+msgstr ""
+
+#: inc/blocks/image/block.json
+msgctxt "block title"
+msgid "Image"
+msgstr ""
+
+#: inc/blocks/image/block.json
+msgctxt "block description"
+msgid "Responsive image block with optional thumbnail styling."
+msgstr ""
+
+#: inc/blocks/image/block.json
+#: inc/blocks/row-image-left/block.json
+#: inc/blocks/row-image-right/block.json
+msgctxt "block keyword"
+msgid "image"
+msgstr ""
+
+#: inc/blocks/image/block.json
+msgctxt "block keyword"
+msgid "photo"
+msgstr ""
+
+#: inc/blocks/image/block.json
+msgctxt "block keyword"
+msgid "picture"
+msgstr ""
+
+#: inc/blocks/image/block.json
+msgctxt "block keyword"
+msgid "thumbnail"
+msgstr ""
+
+#: inc/blocks/list/block.json
+msgctxt "block title"
+msgid "List"
+msgstr ""
+
+#: inc/blocks/list/block.json
+msgctxt "block description"
+msgid "A custom list block that uses ACF fields."
+msgstr ""
+
+#: inc/blocks/list/block.json
+#: inc/blocks/unordered-list/block.json
+msgctxt "block keyword"
+msgid "list"
+msgstr ""
+
+#: inc/blocks/list/block.json
+#: inc/blocks/unordered-list/block.json
+msgctxt "block keyword"
+msgid "unordered"
+msgstr ""
+
+#: inc/blocks/list/block.json
+msgctxt "block keyword"
+msgid "ordered"
+msgstr ""
+
+#: inc/blocks/paragraph/block.json
+msgctxt "block title"
+msgid "Paragraph"
+msgstr ""
+
+#: inc/blocks/paragraph/block.json
+msgctxt "block description"
+msgid "A custom paragraph block that uses ACF fields."
+msgstr ""
+
+#: inc/blocks/paragraph/block.json
+msgctxt "block keyword"
+msgid "paragraph"
+msgstr ""
+
+#: inc/blocks/row-content-center/block.json
+msgctxt "block title"
+msgid "Row Content Center"
+msgstr ""
+
+#: inc/blocks/row-content-center/block.json
+msgctxt "block description"
+msgid "Centered content row with heading, paragraph, and button components."
+msgstr ""
+
+#: inc/blocks/row-content-center/block.json
+#: inc/blocks/row-image-left/block.json
+#: inc/blocks/row-image-right/block.json
+msgctxt "block keyword"
+msgid "row"
+msgstr ""
+
+#: inc/blocks/row-content-center/block.json
+msgctxt "block keyword"
+msgid "center"
+msgstr ""
+
+#: inc/blocks/row-image-left/block.json
+msgctxt "block title"
+msgid "Row Image Left"
+msgstr ""
+
+#: inc/blocks/row-image-left/block.json
+msgctxt "block description"
+msgid "Two-column content block with an image on the left and InnerBlocks on the right."
+msgstr ""
+
+#: inc/blocks/row-image-left/block.json
+#: inc/blocks/row-image-right/block.json
+msgctxt "block keyword"
+msgid "two columns"
+msgstr ""
+
+#: inc/blocks/row-image-right/block.json
+msgctxt "block title"
+msgid "Row Image Right"
+msgstr ""
+
+#: inc/blocks/row-image-right/block.json
+msgctxt "block description"
+msgid "Two-column content block with InnerBlocks on the left and an image on the right."
+msgstr ""
+
+#: inc/blocks/tabs/block.json
+msgctxt "block title"
+msgid "Tabs"
+msgstr ""
+
+#: inc/blocks/tabs/block.json
+msgctxt "block description"
+msgid "A custom tabs block that uses ACF fields."
+msgstr ""
+
+#: inc/blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "tabs"
+msgstr ""
+
+#: inc/blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "tab"
+msgstr ""
+
+#: inc/blocks/unordered-list/block.json
+msgctxt "block title"
+msgid "Unordered List"
+msgstr ""
+
+#: inc/blocks/unordered-list/block.json
+msgctxt "block description"
+msgid "A custom unordered list block using ACF fields."
+msgstr ""
+
+#: inc/blocks/unordered-list/block.json
+msgctxt "block keyword"
+msgid "bullet"
+msgstr ""

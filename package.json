@@ -1,0 +1,59 @@
+{
+	"name": "developer-test",
+	"version": "1.0.0",
+	"description": "Frontend Developer test assignment — custom Gutenberg block in Bedrock",
+	"author": "Endeavour",
+	"license": "GPL-2.0-or-later",
+	"lint-staged": {
+		"/package.json": "wp-scripts lint-pkg-json",
+		"web/app/themes/eds-theme/src/**/*.js": "wp-scripts lint-js --fix --ignore-pattern '**/build/**'",
+		"web/app/themes/eds-theme/src/**/*.scss": "npm run lint:css",
+		"web/app/themes/eds-theme/src/**/*.json": "npx prettier --write",
+		"web/app/themes/eds-theme/**/*.php": [
+			"./vendor/bin/phpcbf --standard=phpcs.xml",
+			"./vendor/bin/phpcs --standard=phpcs.xml"
+		]
+	},
+	"dependencies": {
+		"@wordpress/i18n": "^6.15.0",
+		"bootstrap": "^5.3.8",
+		"embla-carousel": "^8.6.0"
+	},
+	"devDependencies": {
+		"@wordpress/env": "^11.2.0",
+		"@wordpress/scripts": "^31.7.0",
+		"browser-sync-webpack-plugin": "^2.4.0",
+		"cross-env": "^10.1.0",
+		"husky": "^9.1.7",
+		"lint-staged": "^16.3.3"
+	},
+	"scripts": {
+		"prepare": "husky",
+		"build": "wp-scripts build",
+		"watch": "wp-scripts build --watch",
+		"start": "wp-scripts start",
+		"check-engines": "wp-scripts check-engines",
+		"check-licenses": "wp-scripts check-licenses",
+		"format": "wp-scripts format web/app/themes/eds-theme --ignore-path .prettierignore",
+		"lint": "npm run lint:css && npm run lint:js && npm run lint:md:docs && npm run lint:pkg-json && npm run lint:php",
+		"lint:css": "wp-scripts lint-style 'web/app/themes/eds-theme/**/*.scss'",
+		"lint:js": "wp-scripts lint-js 'web/app/themes/eds-theme/**/*.js' --ignore-pattern '**/build/**'",
+		"lint:md:docs": "wp-scripts lint-md-docs 'web/app/themes/eds-theme/**/*.md'",
+		"lint:pkg-json": "wp-scripts lint-pkg-json",
+		"lint:php": "composer run lint:php",
+		"packages-update": "wp-scripts packages-update",
+		"test:e2e": "wp-scripts test-e2e",
+		"test:unit": "wp-scripts test-unit-js",
+		"wp-env": "wp-env",
+		"wp-env:start": "cross-env wp-env start",
+		"wp-env:stop": "cross-env wp-env stop",
+		"wp-env:destroy": "cross-env wp-env destroy",
+		"wp-env:logs": "cross-env wp-env logs",
+		"wp-env:cli": "cross-env wp-env run cli wp",
+		"i18n:pot": "mkdir -p web/app/themes/eds-theme/languages && cross-env wp-env run cli wp i18n make-pot wp-content/themes/eds-theme wp-content/themes/eds-theme/languages/eds-theme.pot --domain=eds-theme --exclude=node_modules,vendor,tests,build,.wp-env",
+		"db:import": "cross-env wp-env run cli wp db import db/backup.sql",
+		"db:export": "cross-env wp-env run cli wp db export db/backup.sql --add-drop-table",
+		"docker:stop:all": "docker stop $(docker ps -a -q)",
+		"setup": "composer update && composer install && npm update && npm install && npm run wp-env:start"
+	}
+}

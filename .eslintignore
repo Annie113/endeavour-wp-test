@@ -1,0 +1,11 @@
+*
+!web/
+web/*
+!web/app/
+web/app/*
+!web/app/themes/
+web/app/themes/*
+!web/app/themes/eds-theme/
+!web/app/themes/eds-theme/**
+web/app/themes/eds-theme/acf-json/**
+web/app/themes/eds-theme/build/**

@@ -1,0 +1,12 @@
+parameters:
+	level: 8
+	paths:
+		- web/app/themes/eds-theme
+	bootstrapFiles:
+		- vendor/autoload.php
+		- vendor/php-stubs/acf-pro-stubs/acf-pro-stubs.php
+		- vendor/php-stubs/wordpress-seo-stubs/wordpress-seo-stubs.php
+		- vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
+	parallel:
+		maximumNumberOfProcesses: 8
+	tmpDir: .phpstan

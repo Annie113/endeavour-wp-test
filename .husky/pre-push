@@ -1,0 +1,2 @@
+composer run analyse:php
+npm run build
