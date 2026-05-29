@@ -6,16 +6,51 @@
 	"title": "Team Member Card",
 	"category": "theme",
 	"description": "Displays a single team member with their name, job title and photo.",
-	"keywords": ["team", "member", "card", "person"],
+	"keywords": [ "team", "member", "card", "person" ],
 	"textdomain": "eds-theme",
 	"attributes": {
+		"name": {
+			"type": "string",
+			"default": ""
+		},
+		"jobTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"bio": {
+			"type": "string",
+			"default": ""
+		},
+		"photoId": {
+			"type": "number"
+		},
+		"photoUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"photoAlt": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundColor": {
+			"type": "string",
+			"default": "#75d7ee"
+		},
+		"linkedinUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"githubUrl": {
+			"type": "string",
+			"default": ""
+		}
 	},
 	"supports": {
 		"html": false,
 		"align": false
 	},
-	"editorScript": "file:./index.js",
-	"editorStyle": "file:./editor.css",
-	"style": "file:./style.css",
+	"editorScript": "file:../../../build/blocks/team-member-card/index.js",
+	"editorStyle": "file:../../../build/blocks/team-member-card/index.css",
+	"style": "file:../../../build/blocks/team-member-card/style-index.css",
 	"render": "file:./render.php"
 }

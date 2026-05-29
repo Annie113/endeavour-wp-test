@@ -33,7 +33,6 @@
     "roots/wordpress": "6.9.4",
     "roots/wp-config": "1.0.0",
     "vlucas/phpdotenv": "^5.5",
-    "wpengine/advanced-custom-fields-pro": "^6.7.1",
     "koodimonni-language/core-nl_nl": "*",
     "wpackagist-theme/twentytwentyfive": "^1.0",
     "wpackagist-plugin/clean-image-filenames": "^1.5",

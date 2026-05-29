@@ -35,3 +35,187 @@
 
 // Custom.
 @import "fonts";
+
+body {
+	background: #fff;
+	color: #172033;
+	font-family: Inter, Aptos, "Helvetica Neue", Arial, sans-serif;
+}
+
+.site-main {
+	width: min(100% - 2rem, 72rem);
+	margin: 0 auto;
+	padding: 4rem 0 2.5rem;
+}
+
+.site-main article {
+	display: block;
+}
+
+.entry-header {
+	max-width: 36rem;
+	margin: 0 0 4rem;
+	text-align: left;
+}
+
+.entry-title {
+	margin: 0;
+	color: #1677b8;
+	font-size: clamp(2.25rem, 6vw, 4.5rem);
+	font-weight: 650;
+	line-height: 1;
+	white-space: nowrap;
+}
+
+.entry-content {
+	display: block;
+}
+
+.team-page-layout > div {
+	display: grid;
+	grid-template-columns: minmax(0, 43rem) minmax(19rem, 24rem);
+	gap: 4rem;
+	align-items: start;
+}
+
+.team-page-copy > div {
+	display: grid;
+	gap: 1rem;
+	max-width: 43rem;
+}
+
+.team-page-card {
+	justify-self: end;
+	padding-top: 0.5rem;
+}
+
+.team-page-intro {
+	max-width: 43rem;
+	margin: 0;
+	color: #5d6878;
+	font-size: 1.15rem;
+	line-height: 1.7;
+	text-align: left;
+}
+
+.wp-block-eds-theme-team-member-card {
+	margin: 0;
+}
+
+.site-footer {
+	width: min(100% - 2rem, 72rem);
+	margin: 0 auto;
+	padding: 1.5rem 0 1.75rem;
+	color: #657287;
+}
+
+.site-footer-inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid rgba(23, 32, 51, 0.12);
+}
+
+.site-footer-brand,
+.site-footer-meta {
+	margin: 0;
+}
+
+.site-footer-brand {
+	color: #172033;
+	font-weight: 800;
+}
+
+.site-footer-meta {
+	text-align: right;
+}
+
+@media (max-width: 640px) {
+
+	.site-main {
+		padding: 2.25rem 0 1rem;
+	}
+
+	.entry-title {
+		white-space: normal;
+	}
+
+	.team-page-layout > div {
+		display: block;
+	}
+
+	.team-page-copy {
+		margin-bottom: 1.5rem;
+	}
+
+	.entry-header {
+		margin-bottom: 2rem;
+	}
+
+	.team-page-copy > div {
+		gap: 0.55rem;
+	}
+
+	.team-page-intro {
+		margin-bottom: 0;
+		font-size: 1.05rem;
+		line-height: 1.55;
+	}
+
+	.wp-block-eds-theme-team-member-card {
+		float: none;
+		margin: 0;
+		width: 100%;
+	}
+
+	.site-footer-inner {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+
+	.site-footer-meta {
+		text-align: left;
+	}
+
+	.site-footer {
+		padding: 1rem 0 1rem;
+	}
+}
+
+@media (min-width: 641px) and (max-width: 1023px) {
+
+	.site-main {
+		padding: 3rem 0 2rem;
+	}
+
+	.entry-header {
+		margin-bottom: 2.5rem;
+	}
+
+	.team-page-layout > div {
+		display: block;
+	}
+
+	.team-page-copy,
+	.team-page-copy > div,
+	.team-page-intro {
+		max-width: 52rem;
+	}
+
+	.team-page-copy {
+		margin-bottom: 2rem;
+	}
+
+	.wp-block-eds-theme-team-member-card {
+		margin: 0;
+	}
+}
+
+@media (min-width: 1024px) {
+
+	.team-page-layout > div {
+		padding-right: 2rem;
+	}
+}
